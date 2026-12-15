@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+db.sqlite3
+*.log
+
+# Django
+media/
+staticfiles/
+.env
+venv/
+env/
+.venv/
+
+# Node / Tailwind dev folder
+z_dev/node_modules/
+z_dev/node_modules
+node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build / misc
+*.bak
+*.tmp

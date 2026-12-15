@@ -1,0 +1,50 @@
+{% extends 'core/base.html' %}
+{% block title %}Contact{% endblock %}
+
+<!-- ========== BLOCK 1: HERO ========== -->
+{% block hero %}
+<section class="bg-orange-50 py-12 text-center">
+  <h1 class="text-4xl lg:text-5xl font-bold text-gray-900">Contact <span style="font-family: 'Dancing Script', cursive;" class="text-orange-600">Us</span></h1>
+  <p class="text-gray-500 mt-2">Have a question? Let us know</p>
+</section>
+{% endblock hero %}
+
+<!-- ========== BLOCK 2: MAINCONTENT ========== -->
+{% block maincontent %}
+<section class="py-12 bg-white">
+  <div class="mx-auto max-w-screen-xl px-4 grid lg:grid-cols-2 gap-10">
+
+    <!-- Left - Our Address -->
+    <div>
+      <h2 class="text-2xl font-bold">Visit Us</h2>
+      <p class="text-gray-500 mt-2 text-sm">Contact us for orders or any questions.</p>
+      <div class="mt-6 space-y-4">
+        <p class="bg-gray-50 p-4 rounded-2xl"><b>Address:</b> Main Bazaar, Khushab</p>
+        <p class="bg-gray-50 p-4 rounded-2xl"><b>Phone:</b> 0300-1234567</p>
+        <p class="bg-gray-50 p-4 rounded-2xl"><b>Timing:</b> 11 AM - 12 AM</p>
+        <p class="bg-gray-50 p-4 rounded-2xl"><b>Email:</b> info@khanakhazana.pk</p>
+      </div>
+    </div>
+
+    <!-- Right - Form -->
+    <div class="border rounded-3xl p-6 shadow-sm bg-white">
+      <form class="space-y-4">
+        <div>
+          <label class="text-sm font-semibold">Enter Name</label>
+          <input type="text" name="name" required placeholder="Ali Khan" class="w-full mt-1 border rounded-xl px-4 py-2.5 outline-none focus:border-orange-500">
+        </div>
+        <div>
+          <label class="text-sm font-semibold">Enter Phone No.</label>
+          <input type="text" name="phone" required placeholder="0300-..." class="w-full mt-1 border rounded-xl px-4 py-2.5 outline-none focus:border-orange-500">
+        </div>
+        <div>
+          <label class="text-sm font-semibold">Enter Message</label>
+          <textarea name="message" rows="4" required placeholder="I want to order Biryani..." class="w-full mt-1 border rounded-xl px-4 py-2.5 outline-none focus:border-orange-500"></textarea>
+        </div>
+        <button class="w-full bg-orange-600 hover:bg-orange-700 text-white font-bold py-3 rounded-full">Send Message →</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+{% endblock maincontent %}
