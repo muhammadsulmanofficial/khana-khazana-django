@@ -183,5 +183,3 @@ BSIT Student | Django Backend Developer
 
 ⭐ If you like this project, don't forget to give it a star!
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
