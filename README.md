@@ -104,3 +104,84 @@ The website follows Django's Model-View-Template (MVT) architecture.
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Khana-Khazana
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install Dependencies
+
+If your repository contains a `requirements.txt` file:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Apply Migrations
+
+```bash
+python manage.py migrate
+```
+
+### 7. Start the Development Server
+
+```bash
+python manage.py runserver
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:8000/
+```
+
+## 🎯 What I Learned
+
+- Django Project and App Structure
+- Django MVT Architecture
+- URL Routing and Views
+- Rendering HTML Templates
+- Django Template Integration
+- Static Files Management
+- Multi-Page Website Development
+- Responsive Web Design
+- Frontend and Backend Integration
+
+## 👨‍💻 Author
+
+**Muhammad Sulman**
+
+BSIT Student | Django Backend Developer
+
+- **GitHub:** [muhammadsulmanofficial](https://github.com/muhammadsulmanofficial)
+- **Email:** [muhammadsulmanofficial99@gmail.com](mailto\:muhammadsulmanofficial99@gmail.com)
+
+---
+
+⭐ If you like this project, don't forget to give it a star!
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
